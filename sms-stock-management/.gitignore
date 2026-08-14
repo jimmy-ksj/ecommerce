@@ -1,0 +1,13 @@
+/node_modules
+.env
+/dist
+/build
+.DS_Store
+
+# backend
+sms-stock-management/backend/node_modules
+sms-stock-management/backend/.env
+
+# frontend
+sms-stock-management/frontend/node_modules
+sms-stock-management/frontend/.env
